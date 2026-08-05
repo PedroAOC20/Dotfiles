@@ -3,6 +3,7 @@
 // ===========================================
 
 screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+spawn-at-startup "noctalia"
 
 // ==================== MÓDULOS ====================
 include "modules/inputs.kdl"
@@ -24,3 +25,5 @@ hotkey-overlay {
 debug {
     honor-xdg-activation-with-invalid-serial
 }
+
+include "noctalia.kdl"

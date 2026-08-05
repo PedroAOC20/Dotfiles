@@ -1,3 +1,3 @@
 # Dotfiles
 
-Esse arquivo ficara informacoes sobre o dotfiles do meu arch linux
+Esse arquivo ficara informacoes sobre o dotfiles do meu linux

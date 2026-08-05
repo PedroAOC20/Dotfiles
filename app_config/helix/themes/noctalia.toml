@@ -11,15 +11,15 @@
 "constant.character" = "secondaryContainer"
 "constant.character.escape" = "tertiaryContainer"
 
-"string" = { fg = "tertiary", bg = "surfaceContainerHigh" }
-"string.regexp" = { fg = "tertiaryContainer", bg = "surfaceContainerHigh" }
-"string.special" = { fg = "tertiary", bg = "surfaceContainerHigh" }
-"string.special.symbol" = { fg = "tertiary", bg = "surfaceContainerHigh" }
+"string" = { fg = "tertiary"}
+"string.regexp" = { fg = "tertiaryContainer" }
+"string.special" = { fg = "tertiary" }
+"string.special.symbol" = { fg = "tertiary" }
 "string.special.path" = { fg = "secondary", underline = { color = "secondary", style = "line" } }
 
 "path" = { fg = "secondary", underline = { color = "secondary", style = "line" } }
 
-"comment" = { fg = "outline", bg = "surfaceContainerHigh", modifiers = ["italic"] }
+"comment" = { fg = "outline", modifiers = ["italic"] }
 
 "variable" = "onSurface"
 "variable.builtin" = "secondary"
@@ -28,8 +28,7 @@
 
 "label" = "secondary"
 
-"punctuation" = "outlineVariant"
-"punctuation.special" = "outline"
+"punctuation" = "outline"
 
 "keyword" = { fg = "primary", modifiers = ["bold"] }
 "keyword.control.conditional" = { fg = "tertiary", modifiers = ["italic", "bold"] }
@@ -96,7 +95,7 @@
 "ui.menu" = { fg = "onSurface", bg = "surfaceContainer" }
 "ui.menu.selected" = { fg = "onPrimary", bg = "primary", modifiers = ["bold"] }
 
-"ui.selection" = { bg = "surfaceContainerHigh" }
+"ui.selection" = { bg = "primaryContainer", fg = "onPrimaryContainer" }
 
 "ui.highlight" = { bg = "primaryContainer", modifiers = ["bold"] }
 
@@ -124,39 +123,39 @@ plus = "#a6e3a1"
 delta = "#89b4fa"
 
 # Template colors
-primary = "#bfc2ff"
-surfaceTint = "#bfc2ff"
-onPrimary = "#202578"
-primaryContainer = "#383e8f"
-onPrimaryContainer = "#e0e0ff"
+primary = "#dcc39b"
+surfaceTint = "#dcc39b"
+onPrimary = "#3d2e11"
+primaryContainer = "#ae9772"
+onPrimaryContainer = "#3f3013"
 
-secondary = "#c5c4dd"
-onSecondary = "#2e2f42"
-secondaryContainer = "#444559"
-onSecondaryContainer = "#e1e0f9"
+secondary = "#d3c4b1"
+onSecondary = "#382f22"
+secondaryContainer = "#514839"
+onSecondaryContainer = "#c4b6a4"
 
-tertiary = "#e8b9d5"
-onTertiary = "#46263b"
-tertiaryContainer = "#5e3c52"
-onTertiaryContainer = "#ffd8ed"
+tertiary = "#c1cba6"
+onTertiary = "#2c3319"
+tertiaryContainer = "#959e7c"
+onTertiaryContainer = "#2d351b"
 
 error = "#ffb4ab"
 onError = "#690005"
 errorContainer = "#93000a"
 onErrorContainer = "#ffdad6"
 
-background = "#131316"
-onBackground = "#e5e1e6"
-surface = "#131316"
-onSurface = "#e5e1e6"
-surfaceVariant = "#46464f"
-onSurfaceVariant = "#c7c5d0"
+background = "#151310"
+onBackground = "#e8e1dc"
+surface = "#151310"
+onSurface = "#e8e1dc"
+surfaceVariant = "#4d463c"
+onSurfaceVariant = "#d0c5b8"
 
-outline = "#918f9a"
-outlineVariant = "#46464f"
+outline = "#988f83"
+outlineVariant = "#4d463c"
 
-surfaceContainerLowest = "#0e0e11"
-surfaceContainerLow = "#1b1b1f"
-surfaceContainer = "#201f23"
-surfaceContainerHigh = "#2a292d"
-surfaceContainerHighest = "#353438"
+surfaceContainerLowest = "#100e0b"
+surfaceContainerLow = "#1d1b18"
+surfaceContainer = "#221f1c"
+surfaceContainerHigh = "#2c2a27"
+surfaceContainerHighest = "#373431"
