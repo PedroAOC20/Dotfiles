@@ -1,35 +1,75 @@
-# =============
-# = APARENCIA =
-# =============
+# Ghostty: uso diário para desenvolvimento, junto com o Krohnkite.
+#
+#   Meta + hjkl          janelas (Krohnkite)
+#   Alt  + hjkl/setas    splits (mesma lógica, um nível abaixo)
+#   Alt  + Shift + hjkl  redimensiona o split
+#   Ctrl + Shift + ...   cria ou fecha
+#
+# Recarregar: Ctrl+Shift+,   Paleta de comandos: Ctrl+Shift+P
 
-theme = noctalia
+# --- Aparência ---------------------------------------------------------------
+theme = Night Owl
 
-font-family = FiraCode Font
-font-size = 12.5
+font-family = "Hurmit Nerd Font"
+font-size = 12
 
-background-opacity = 0.9
+background-opacity = 0.20
+background-blur = true
 
-copy-on-select = true
+window-decoration = server
+window-padding-x = 6
+window-padding-y = 4
+window-padding-balance = true
 
+# Deixa claro qual split está em foco.
+unfocused-split-opacity = 0.8
+split-divider-color = #5f7e97
+
+# Evita o overlay de tamanho a cada ajuste do tiling.
+resize-overlay = never
+
+# --------------------
+# Fluxo de trabalho
+# --------------------
 mouse-hide-while-typing = true
 
-gtk-titlebar = false
+# Histórico por terminal, alocado conforme o uso (padrão: 50 MB).
+scrollback-limit-bytes = 2000
 
-cursor-style = block
-cursor-style-blink = true
+# Avisa quando um comando longo termina em um split ou janela sem foco.
+notify-on-command-finish = unfocused
+notify-on-command-finish-action = no-bell,notify
+notify-on-command-finish-after = 30s
 
-window-padding-x = 8
-window-padding-y = 8
+# Usa TERM compatível ao conectar via SSH em máquinas sem o terminfo do Ghostty.
+shell-integration-features = ssh-env
 
-# ==============
-# = UTILITARIO =
-# ==============
+# Terminal suspenso, fora do tiling.
+quick-terminal-size = 45%
+keybind = global:super+y=toggle_quick_terminal
 
-shell-integration = fish
-confirm-close-surface = false
+# --- Splits: criar e fechar --------------------------------------------------
+keybind = ctrl+shift+d=new_split:right
+keybind = ctrl+shift+e=new_split:down
+# Fecha só o split atual; a última aba/janela fecha junto com o último split.
+keybind = ctrl+shift+w=close_surface
+keybind = ctrl+shift+alt+w=close_tab:this
 
-# =============
-# == ATALHOS ==
-# =============
-keybind = ctrl+h=goto_split:next
-keybind = ctrl+l=goto_split:previous
+# --- Splits: navegar ---------------------------------------------------------
+# performable: sem split na direção, a tecla segue para o shell ou programa.
+keybind = performable:alt+h=goto_split:left
+keybind = performable:alt+j=goto_split:down
+keybind = performable:alt+k=goto_split:up
+keybind = performable:alt+l=goto_split:right
+keybind = performable:alt+left=goto_split:left
+keybind = performable:alt+down=goto_split:down
+keybind = performable:alt+up=goto_split:up
+keybind = performable:alt+right=goto_split:right
+
+# --- Splits: organizar -------------------------------------------------------
+keybind = performable:alt+shift+h=resize_split:left,40
+keybind = performable:alt+shift+j=resize_split:down,40
+keybind = performable:alt+shift+k=resize_split:up,40
+keybind = performable:alt+shift+l=resize_split:right,40
+keybind = performable:alt+z=toggle_split_zoom
+keybind = performable:alt+equal=equalize_splits
