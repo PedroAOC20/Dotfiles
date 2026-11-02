@@ -21,4 +21,4 @@ alias fdar "fd --type f"
 # =========
 # = outro =
 # =========
-alias hx helix
+

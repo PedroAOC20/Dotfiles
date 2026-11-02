@@ -3,3 +3,4 @@
 SETUVAR --export EDITOR:hx
 SETUVAR --export VISUAL:hx
 SETUVAR __fish_initialized:4300
+SETUVAR fish_user_paths:/home/pedro/\x2elocal/bin

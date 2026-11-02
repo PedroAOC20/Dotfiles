@@ -3,14 +3,16 @@ if status is-interactive
 end
 
 # =============
-# Bem-vindo
+# Configuracoes de desenvolvimento
 # =============
-set --erase fish_greeting
+
+mise activate fish | source
 
 # ===============
 # inicializadores
 # ===============
 starship init fish | source
 
-set -gx EDITOR helix
-set -gx VISUAL helix
+set -gx EDITOR nvim
+set -gx VISUAL nvim
+mise activate fish | source
