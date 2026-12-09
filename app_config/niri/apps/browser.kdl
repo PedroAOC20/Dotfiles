@@ -1,0 +1,9 @@
+binds {
+    Mod+B hotkey-overlay-title="Navegador" { spawn "flatpak" "run" "app.zen_browser.zen"; }
+}
+
+window-rule {
+    match title="^Picture-in-Picture$"
+    match title="^Picture in picture$"
+    open-floating true
+}

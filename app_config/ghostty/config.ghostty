@@ -8,7 +8,7 @@
 # Recarregar: Ctrl+Shift+,   Paleta de comandos: Ctrl+Shift+P
 
 # --- Aparência ---------------------------------------------------------------
-theme = Night Owl
+theme = noctalia
 
 font-family = "Hurmit Nerd Font"
 font-size = 12

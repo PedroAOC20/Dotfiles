@@ -1,29 +1,17 @@
-// ===========================================
-// NIRI HOME
-// ===========================================
+include "core/input.kdl"
+include "core/outputs.kdl"
+include "core/layout.kdl"
+include "core/misc.kdl"
 
-screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
-spawn-at-startup "noctalia"
+include "apps/noctalia.kdl"
+include "apps/steam-games.kdl"
+include "apps/browser.kdl"
 
-// ==================== MÓDULOS ====================
-include "modules/inputs.kdl"
-include "modules/outputs.kdl"
-include "modules/layout.kdl"
-include "modules/animations.kdl"
-include "modules/windows-rules.kdl"
-
-// ==================== BINDS ====================
-include "binds/core.kdl"
-include "binds/apps.kdl"
+include "binds/launchers.kdl"
 include "binds/navigation.kdl"
+include "binds/workspaces.kdl"
+include "binds/windows.kdl"
 include "binds/media.kdl"
-
-hotkey-overlay {
-    // skip-at-startup
-}
-
-debug {
-    honor-xdg-activation-with-invalid-serial
-}
+include "binds/system.kdl"
 
 include "noctalia.kdl"

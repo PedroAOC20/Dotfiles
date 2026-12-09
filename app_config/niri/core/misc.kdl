@@ -1,0 +1,16 @@
+prefer-no-csd
+
+screenshot-path "~/Imagens/Capturas de tela/Captura de tela de %Y-%m-%d %H-%M-%S.png"
+
+hotkey-overlay {
+    skip-at-startup
+}
+
+environment {
+    QT_QPA_PLATFORM "wayland"
+    ELECTRON_OZONE_PLATFORM_HINT "auto"
+}
+
+debug {
+    honor-xdg-activation-with-invalid-serial
+}

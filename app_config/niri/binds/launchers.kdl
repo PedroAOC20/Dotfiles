@@ -1,0 +1,4 @@
+binds {
+    Mod+Return hotkey-overlay-title="Terminal" { spawn "ghostty"; }
+    Mod+E hotkey-overlay-title="Arquivos" { spawn "luciole"; }
+}
