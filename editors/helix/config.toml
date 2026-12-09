@@ -1,0 +1,103 @@
+# Tema: troque ao vivo com  :theme <Tab>
+theme = "night_owl_ghostty"
+
+[editor]
+line-number = "relative"
+cursorline = true
+color-modes = true
+true-color = true
+bufferline = "multiple"
+scrolloff = 8
+rulers = [100]
+popup-border = "all"
+completion-trigger-len = 1
+idle-timeout = 150
+completion-timeout = 150
+# y/p usam a area de transferencia do sistema
+default-yank-register = "+"
+# Limpeza ao salvar
+insert-final-newline = true
+trim-final-newlines = true
+trim-trailing-whitespace = true
+# Mostra o erro na propria linha, sem precisar abrir nada
+end-of-line-diagnostics = "hint"
+
+[editor.inline-diagnostics]
+cursor-line = "warning"
+
+[editor.auto-save]
+focus-lost = true
+
+[editor.cursor-shape]
+normal = "block"
+insert = "bar"
+select = "underline"
+
+[editor.file-picker]
+# Mostra dotfiles; .gitignore continua sendo respeitado
+hidden = false
+
+[editor.indent-guides]
+render = true
+character = "▏"
+skip-levels = 1
+
+[editor.lsp]
+display-inlay-hints = true
+display-progress-messages = true
+
+[editor.search]
+smart-case = true
+wrap-around = true
+
+[editor.soft-wrap]
+enable = false
+
+[editor.statusline]
+left = ["mode", "spinner", "version-control", "file-name", "read-only-indicator", "file-modification-indicator"]
+center = []
+right = ["diagnostics", "workspace-diagnostics", "selections", "register", "position", "position-percentage", "file-encoding", "file-type"]
+separator = "│"
+mode.normal = "NOR"
+mode.insert = "INS"
+mode.select = "SEL"
+
+[editor.whitespace.render]
+tab = "all"
+nbsp = "all"
+
+[keys.normal]
+esc = ["collapse_selection", "keep_primary_selection"]
+C-s = ":write"
+H = ":buffer-previous"
+L = ":buffer-next"
+
+[keys.insert]
+C-s = ["normal_mode", ":write"]
+
+[keys.normal.space]
+q = ":quit"
+x = ":buffer-close"
+# Yazi: escolhe arquivo(s) e abre no Helix
+o = [
+  ':sh rm -f ~/.cache/helix/yazi-chooser',
+  ':insert-output yazi "%{buffer_name}" --chooser-file="$HOME/.cache/helix/yazi-chooser"',
+  ':sh printf "\x1b[?1049h\x1b[?2004h" > /dev/tty',
+  ':redraw',
+  ':open %sh{cat ~/.cache/helix/yazi-chooser}',
+]
+# Lazygit: salva tudo, abre e recarrega ao sair
+l = [
+  ':write-all',
+  ':insert-output lazygit >/dev/tty',
+  ':sh printf "\x1b[?1049h\x1b[?2004h" > /dev/tty',
+  ':redraw',
+  ':reload-all',
+]
+
+# Liga/desliga: espaco + t + ...
+[keys.normal.space.t]
+w = ":toggle soft-wrap.enable"
+i = ":toggle lsp.display-inlay-hints"
+n = ":toggle line-number absolute relative"
+f = ":toggle auto-format"
