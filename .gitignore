@@ -1,0 +1,15 @@
+# Backups
+*.bak
+*.backup
+*~
+
+# Estado local do fish (gerado automaticamente, específico da máquina)
+fish_variables
+
+# Nix
+result
+result-*
+
+# Sistema / editores
+.DS_Store
+*.swp
